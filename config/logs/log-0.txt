@@ -1,1 +1,6 @@
 [05-14-2026 01:31:47] [I] Server loaded. Type 'help' for help.
+[05-14-2026 01:38:55] [I] Server loaded. Type 'help' for help.
+[05-14-2026 01:40:18] [I] name set to Haru's Garden.
+[05-14-2026 01:40:50] [E] Unknown config: 'description'. Run the command with no arguments to get a list of valid configs.
+[05-14-2026 01:42:19] [I] desc set to "Mindustry server for Haru's Garden. Stable version v157.4".
+[05-14-2026 01:42:43] [I] motd set to "Welcome to Haru's Garden!!".
